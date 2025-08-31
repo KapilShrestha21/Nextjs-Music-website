@@ -1,0 +1,64 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "/courses/guitar.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Piano for Beginners",
+      "slug": "piano-for-beginners",
+      "description": "A step-by-step guide to playing piano for complete beginners.",
+      "price": 79.99,
+      "instructor": "Jane Smith",
+      "isFeatured": true,
+      "image": "/courses/piano.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Mastering Drums",
+      "slug": "mastering-drums",
+      "description": "An intermediate course on drumming techniques and rhythm patterns.",
+      "price": 119.99,
+      "instructor": "Mike Johnson",
+      "isFeatured": true,
+      "image": "/courses/drums.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Advanced Music Theory",
+      "slug": "advanced-music-theory",
+      "description": "Dive deep into chord progressions, harmony, and composition.",
+      "price": 149.99,
+      "instructor": "Emily Davis",
+      "isFeatured": true,
+      "image": "/courses/theory.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Singing Essentials",
+      "slug": "singing-essentials",
+      "description": "Learn vocal warm-ups, breathing techniques, and performance tips.",
+      "price": 89.99,
+      "instructor": "Chris Brown",
+      "isFeatured": true,
+      "image": "/courses/singing.jpg"
+    },
+    {
+  "id": 7,
+  "title": "Electronic Music Production",
+  "slug": "electronic-music-production",
+  "description": "Create beats and melodies, and learn to use synthesizers and digital audio workstations.",
+  "price": 129.99,
+  "instructor": "Alex Turner",
+  "isFeatured": true,
+  "image": "/courses/electronic.jpg"
+}
+  ]
+}
